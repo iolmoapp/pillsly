@@ -1,6 +1,6 @@
 {
   "name": "pillsly",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "private": true,
   "description": "Show, hide, and reorder composer pills and + New tab menu items across every Paseo plugin and built-in control with instant live updates.",
   "license": "MIT",
